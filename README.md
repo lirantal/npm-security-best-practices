@@ -133,7 +133,7 @@ blockExoticSubdeps: true
 - 16 [Do not trust the official npmjs.org registry](#16-do-not-trust-the-official-npmjsorg-registry)
 - 17 [Prevent dependency confusion attacks](#17-prevent-dependency-confusion-attacks)
 
-** Resources **
+**Resources:**
 
 - [FAQ](#faq)
 
