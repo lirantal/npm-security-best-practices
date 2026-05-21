@@ -1109,7 +1109,7 @@ npmScopes:
 
 ### Q. How to reconcile security fixes with minimum release age?
 
-Question: The scenario is where a projec enforces a package freshness policy such as pnpm's `minimumReleaseAge` or npm's `min-release-age` directives. Yet, some of the packages used in a project may receive security fixes that need to be rushed (and shouldn't wait the time threshold such as 7 days or more until a new version for the package is installed). What is the recommended workflow to support that?
+Question: The scenario is where a project enforces a package freshness policy such as pnpm's `minimumReleaseAge` or npm's `min-release-age` directives. Yet, some of the packages used in a project may receive security fixes that need to be rushed (and shouldn't wait the time threshold such as 7 days or more until a new version for the package is installed). What is the recommended workflow to support that?
 
 Answer: The following workflows are supported to address this issue:
 1. pnpm has built-in capabilities to address this by running `pnpm audit --fix` which maintains the package freshness policy but allows exception for where a fix is required to upgrade a package, which then updates the `pnpm-workspace.yaml` file with specific exclusions for the package with the freshness override.
