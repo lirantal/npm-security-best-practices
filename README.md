@@ -11,7 +11,7 @@
 <p align="center">
  <img src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" alt="Awesome" />
  <img src="https://badgen.net/badge/total%20best%20practices/17/blue" alt="npm security best practices" />
- <img src="https://badgen.net/badge/Last%20Update/Apr%2010/green" />
+ <img src="https://badgen.net/badge/Last%20Update/May%2021/green" />
  <a href="https://www.github.com/lirantal/nodejs-cli-apps-best-practices" target="_blank">
   <img src="https://badgen.net/badge/npm/Security Best Practices/purple" alt="npm Security Best Practices"/>
  </a>
