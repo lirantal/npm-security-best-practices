@@ -639,6 +639,7 @@ Bun uses its own lockfile format - either `bun.lock` (text-based, default since 
 > - Follow Bun's security best practices, including using `minimumReleaseAge` cooldown (see [section 3.1](#31-npm--pnpm--bun--yarn-minimumreleaseage-cooldown))
 
 ---
+- [lockguard-ci](https://github.com/vovanmix-oss/lockguard-ci) — CI gate for Bun (`bun.lock`), pnpm, and npm lockfiles enforcing registry-origin allowlists, SHA-512 integrity, minimum publish-age cool-offs, and newly added lifecycle-script blocks.
 
 ## 6. Use npm ci
 
